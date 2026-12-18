@@ -11,7 +11,7 @@ import java.time.LocalDate;
 @Entity
 @Data
 @NoArgsConstructor
-public class Compte {
+public class CompteCourant {
 
     @Id
     @GeneratedValue
